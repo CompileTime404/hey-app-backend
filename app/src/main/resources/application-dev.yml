@@ -1,0 +1,36 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  mail:
+    host: smtp.mailgun.org
+    username: heyapp@sandboxddb1d38490264ea3a742227e21674f08.mailgun.org
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          ssl:
+            trust: smtp.mailgun.org
+
+
+jwt:
+  expiration-minutes: 1000
+
+nginx:
+  require-proxy: false
+
+heyapp:
+  email:
+    url: "http://localhost:8080"
+  rate-limit:
+    ip:
+      apply-limit: false
+  web-socket:
+    allowed-origin: "http://localhost:8080"
+
+logging:
+  level:
+    com.dorianbanic.heyapp: DEBUG

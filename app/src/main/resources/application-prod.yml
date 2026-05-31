@@ -1,0 +1,22 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  mail:
+    host: smtp.mailgun.org
+    username: heyapp@sandboxddb1d38490264ea3a742227e21674f08.mailgun.org
+
+jwt:
+  expiration-minutes: 15
+
+nginx:
+  require-proxy: true
+
+heyapp:
+  email:
+    url: "https://heyapp.com"
+  rate-limit:
+    ip:
+      apply-limit: true
+  web-socket:
+    allowed-origin: "https://heyapp.com"
